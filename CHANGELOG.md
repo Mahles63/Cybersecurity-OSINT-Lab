@@ -31,7 +31,17 @@ All notable changes to this project will be documented in this file.
 
 ## Day 10 - Phishing Infrastructure Investigation
 
-Day 10 project folder is present in the local repository view. Detailed changes have not been supplied for this changelog entry and are intentionally left unverified.
+### Focus
+- Phishing infrastructure investigation as part of the Cybersecurity & OSINT Lab.
+- Applying OSINT investigation and evidence-based reporting methodology to phishing-related infrastructure.
+
+### Documentation approach
+- Record observable indicators and source references.
+- Distinguish confirmed findings from leads requiring corroboration.
+- Assess source reliability, confidence, and possible false positives.
+- Preserve investigation notes and supporting evidence for review.
+
+*This entry describes the Day 10 topic and intended analytical approach; it does not claim specific tools, indicators, targets, or detection results that have not been provided here.*
 
 ## Day 9 - Parrot Security Deployment & Validation
 
